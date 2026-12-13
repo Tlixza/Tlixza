@@ -1,4 +1,4 @@
-# Tlixza
+![Tlixza — Websites and small web apps](banner.png)
 
 **Websites and small web apps**
 
